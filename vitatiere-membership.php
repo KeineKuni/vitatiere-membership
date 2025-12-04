@@ -2,7 +2,7 @@
 /**
  * Plugin Name: 活力提爾會員制度
  * Description: 活力提爾會員制度
- * Version: 1.30
+ * Version: 1.31
  * Author: Kuni
  */
 
@@ -167,14 +167,21 @@ add_action('woocommerce_account_member-level_endpoint', function() {
     echo '<p style="font-size:18px; margin:15px 0 4px 0;">一年內累積消費：<strong>' . number_format($total) . ' 元</strong></p>';
 
     // 會員制度圖片
-    // $img_url = "https://vitatiere.com.tw/wp-content/uploads/2024/08/皮毛_sub-3.png";
-    // echo '<div style="margin-top:28px;">
-    //         <img src="' . esc_url($img_url) . '" 
-    //              alt="會員制度" 
-    //              style="width:100%; max-width:100%; border-radius:10px;">
-    //       </div>';
+    // 會員制度圖片
+    $img_url1 = "https://i.postimg.cc/ydCxcBQZ/1.webp";
+    $img_url2 = "https://i.postimg.cc/bJfrk8CS/2.webp";
 
-    // echo '</div>';
+    echo '<div style="margin-top:28px;">
+            <img src="' . esc_url($img_url1) . '" 
+                alt="會員制度1" 
+                style="width:100%; max-width:100%; border-radius:10px; margin-bottom:20px;">
+
+            <img src="' . esc_url($img_url2) . '" 
+                alt="會員制度2" 
+                style="width:100%; max-width:100%; border-radius:10px;">
+        </div>';
+
+    echo '</div>';
 });
 
 /**
