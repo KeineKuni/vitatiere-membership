@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: 活力提爾會員制度
- * Description: 活力提爾會員制度 - 自動計算等級、折扣與生日欄位
- * Version: 1.32
+ * Description: 會員等級、折扣、後台會員列表生日與註冊時間欄位
+ * Version: 1.33
  * Author: Kuni
  */
 

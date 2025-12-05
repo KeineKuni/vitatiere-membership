@@ -3,9 +3,9 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-/**
- * 購物車自動折扣
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  購物車自動折扣
+////////////////////////////////////////////////////////////////////////////////////////////
 add_action( 'woocommerce_cart_calculate_fees', function( $cart ) {
     if ( is_admin() && ! defined( 'DOING_AJAX' ) ) return;
 
@@ -33,9 +33,9 @@ add_action( 'woocommerce_cart_calculate_fees', function( $cart ) {
     }
 });
 
-/**
- * 會員中心：新增選單項目
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  會員中心：新增選單項目
+////////////////////////////////////////////////////////////////////////////////////////////
 add_filter( 'woocommerce_account_menu_items', function( $items ) {
     $new_items = [];
     foreach ( $items as $key => $label ) {
@@ -47,9 +47,9 @@ add_filter( 'woocommerce_account_menu_items', function( $items ) {
     return $new_items;
 });
 
-/**
- * 載入樣式與 icon
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  載入樣式與 icon
+////////////////////////////////////////////////////////////////////////////////////////////
 add_action( 'wp_enqueue_scripts', function() {
     wp_enqueue_style( 'dashicons' );
 });
@@ -63,9 +63,9 @@ add_action( 'wp_head', function() {
     </style>';
 });
 
-/**
- * 會員中心：會員等級頁面內容
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  會員中心：會員等級頁面內容
+////////////////////////////////////////////////////////////////////////////////////////////
 add_action( 'woocommerce_account_member-level_endpoint', function() {
     $user_id = get_current_user_id();
     $total   = vt_get_user_annual_spending( $user_id );
@@ -103,9 +103,9 @@ add_action( 'woocommerce_account_member-level_endpoint', function() {
     echo '</div>';
 });
 
-/**
- * 前端編輯帳號：新增生日欄位 UI
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  前端編輯帳號：新增生日欄位 UI
+////////////////////////////////////////////////////////////////////////////////////////////
 add_action( 'woocommerce_edit_account_form', function() {
     $user_id  = get_current_user_id();
     $birthday = get_user_meta( $user_id, 'birthday_mmdd', true );
@@ -162,9 +162,9 @@ add_action( 'woocommerce_edit_account_form', function() {
     <?php
 }, 5 );
 
-/**
- * 前端編輯帳號：儲存生日
- */
+////////////////////////////////////////////////////////////////////////////////////////////
+//  前端編輯帳號：儲存生日
+////////////////////////////////////////////////////////////////////////////////////////////
 add_action( 'woocommerce_save_account_details', function( $user_id ) {
     $mm = isset( $_POST['birthday_mm'] ) ? intval( $_POST['birthday_mm'] ) : 0;
     $dd = isset( $_POST['birthday_dd'] ) ? intval( $_POST['birthday_dd'] ) : 0;
