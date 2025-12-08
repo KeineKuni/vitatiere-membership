@@ -2,7 +2,7 @@
 /**
  * Plugin Name: 活力提爾會員制度
  * Description: 會員等級、折扣、後台會員列表生日與註冊時間欄位
- * Version: 1.33
+ * Version: 1.34
  * Author: Kuni
  */
 

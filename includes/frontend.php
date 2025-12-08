@@ -93,8 +93,8 @@ add_action( 'woocommerce_account_member-level_endpoint', function() {
 
     echo '<p style="font-size:18px; margin:15px 0 4px 0;">一年內累積消費：<strong>' . number_format( $total ) . ' 元</strong></p>';
 
-    $img_url1 = "https://i.postimg.cc/xf6ZgDB7/hui-yuan-zhuan-shu-you-hui.png";
-    $img_url2 = "https://i.postimg.cc/NsdnbqZS/hui-yuan-jie-ji.png";
+    $img_url1 = "https://vitatiere.com.tw/wp-content/uploads/2025/12/member_special.webp";
+    $img_url2 = "https://vitatiere.com.tw/wp-content/uploads/2025/12/member_level.webp";
 
     echo '<div style="margin-top:28px;">
             <img src="' . esc_url( $img_url1 ) . '" alt="會員制度1" style="width:100%; max-width:100%; border-radius:10px; margin-bottom:20px;">
